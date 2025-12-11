@@ -1,0 +1,5 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.hero{ background: linear-gradient(90deg, rgba(2,80,150,0.9), rgba(4,122,202,0.85)); padding: 4rem 0; }
+.logo{ width:36px; height:36px; object-fit:cover; }
+.card { border-radius: 12px; }
+#result{ white-space: pre-wrap; }
